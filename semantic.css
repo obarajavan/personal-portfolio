@@ -1,0 +1,56 @@
+body{
+    font-family: cursive;
+    margin: 0;
+    font-style: unset;
+ }
+ header{
+    background-color: black;
+    text-align: center;
+    padding: 10px;
+    color: aliceblue;
+ }
+ nav ul li{
+    display: inline;
+   margin: 15px;
+   color: chocolate; 
+ }
+ nav ul li a{
+    text-decoration: none;
+    color: blueviolet;
+    padding: 15px;
+    border-radius: 5px;
+ }
+ nav ul li a:hover{
+    color: darkred;
+ }
+ main{
+   width: 80%;
+   margin: 10px auto;
+ }
+ section{
+   border: 1px auto coral;
+   margin-bottom: 10px;
+   padding: 10px;
+   box-shadow: 5px 5px 5px plum
+ }
+ h2{
+   color: maroon;
+ }
+ h3{
+ color: blueviolet;
+ }
+ .safari{
+   border: 1px solid pink;
+   border-radius: 5px;
+   margin-bottom: 10px;
+   padding: 10px;
+   box-shadow: 5px 5px 5px burlywood;
+ }
+ footer{
+   background-color: burlywood;
+   text-align: center;
+   padding: 10px;
+ }
+ #bud{
+   width: 50px;
+ }
